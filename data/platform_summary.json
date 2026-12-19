@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-12-08 00:41",
+  "updated_utc": "2026-12-19 00:18",
   "national_total": null,
   "sample_size": 1500,
   "stay_minutes": {
-    "count": 908,
-    "avg": 12.7,
-    "median": 11.7
+    "count": 869,
+    "avg": 12.8,
+    "median": 11.2
   },
   "severe": {
-    "cardiac_arrest_pct": 0.1,
-    "severe_trauma_pct": 9.3,
+    "cardiac_arrest_pct": 0.0,
+    "severe_trauma_pct": 10.4,
     "severe_symptom_pct": 0.0
   }
 }
